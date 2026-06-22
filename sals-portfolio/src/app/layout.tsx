@@ -16,7 +16,7 @@ const geistMono = Geist_Mono({
 
 // Production-ready SEO Metadata Engine
 export const metadata: Metadata = {
-    metadataBase: new URL('https://yourdomain.com'),
+    metadataBase: new URL('https://sals-portfolio.vercel.app'),
     title: 'Sal | Motion Designer & Video Editor',
     description: 'I create premium video edits and motion graphics, high-end gaming content, cinematic effects, and custom visual assets that stand out.',
     openGraph: {
