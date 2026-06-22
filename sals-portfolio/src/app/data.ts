@@ -85,7 +85,7 @@ export const WORKS: WorkItem[] = [
         category: 'Longs + Shorts',
         contentType: 'Gaming/VFX',
         year: '2025 - Present',
-        thumb: '/assets/luke_desk1.jpg',
+        thumb: '/assets/luke_desk1.JPG',
         role: 'Video Editor',
         responsibilities: [
             'Cut down long 4-hour livestream raw footage to find and create the best, high-retention short videos.',
