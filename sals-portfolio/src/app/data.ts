@@ -202,7 +202,7 @@ export const WORKS: WorkItem[] = [
         ],
         pinnedLong: 'nWxk-cAkAkU',
         longs: ['v5SoQWTrMTM' , 'NDi0Il0aHp4'],
-        pinnedShort: 'https://www.youtube.com/shorts/7Dz7fJjd7O8',
+        pinnedShort: '7Dz7fJjd7O8',
         shorts: ['U0-WTpx2HPo','0XTqp0Zm2ow', 'gkGKKwhjFf0','rL_9x3bwO60','2glNaYR8Zo0', 'qfuB0jjaYAA', 'JUEDIQuElAs','8cyC_EmLM2I',
             'sBq0cz3MLfc','6GNsbImIFcE','07Aa-ACLsN8','MZ_nqF5tWhg','USjC3DpB7zU','KjFD8ZMmSdc', 'mr37WEGFyj4','mGK2dbC8qf8','w-7vK1eF_jQ',
             'lHMWz__AuJc','ZN-R2S55qoU','Vyivx_CwHSE','yWfMQtzvJiE','4kSFR-Eee-g','Sz71XzHIEKk','6E0HcX8bzko',
